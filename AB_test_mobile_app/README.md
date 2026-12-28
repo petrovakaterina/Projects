@@ -18,7 +18,7 @@ sessions_project_test.csv (данные за весь период теста �
 - Python 3.x
 - pandas, numpy
 - matplotlib
-- statsmodels (NormalIndPower, proportion_effectsize)
+- statsmodels
 - scipy (stats)
 - math (ceil)
 
